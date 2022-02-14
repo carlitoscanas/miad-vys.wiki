@@ -1,0 +1,1 @@
+## Documentación para narrar a un equipo de trabajo
